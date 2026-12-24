@@ -1,0 +1,12 @@
+# Terraform's local plugin folder
+.terraform/
+
+#State files: never commit these
+*.tfstate
+*.tfstate*
+
+#Variable files with  your personal values
+*.tfvars
+
+#Mac system files
+.DS_Store
