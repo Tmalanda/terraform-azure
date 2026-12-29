@@ -14,3 +14,8 @@ variable "subscription_id" {
   description = "Azure subscription ID."
   type        = string
 }
+
+variable "my_ip" {
+  description = "My home public IP address, allowed to SSH in"
+  type        = string
+}
